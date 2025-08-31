@@ -1,0 +1,128 @@
+2025-05-05 11:31:31An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 136: 2 - Undefined variable $erroravatar
+2025-05-05 11:31:31An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 325: 8 - Only variables should be passed by reference
+2025-05-05 11:31:31An error has occured in the file C:\xampp\htdocs\2330041\index.php at line 72: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 11:31:31An error has occured in the file C:\xampp\htdocs\2330041\index.php at line 75: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 11:32:43An error has occured in the file C:\xampp\htdocs\2330041\index.php at line 72: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 11:32:43An error has occured in the file C:\xampp\htdocs\2330041\index.php at line 75: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 11:34:09An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 137: 2 - Undefined variable $erroravatar
+2025-05-05 11:34:09An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 325: 8 - Only variables should be passed by reference
+2025-05-05 11:34:31An error has occured in the file C:\xampp\htdocs\2330041\account.php at line 69: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 11:34:31An error has occured in the file C:\xampp\htdocs\2330041\account.php at line 74: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 11:34:31An error has occured in the file C:\xampp\htdocs\2330041\account.php at line 79: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 11:34:31An error has occured in the file C:\xampp\htdocs\2330041\account.php at line 84: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 11:34:31An error has occured in the file C:\xampp\htdocs\2330041\account.php at line 89: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 11:34:31An error has occured in the file C:\xampp\htdocs\2330041\account.php at line 96: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 11:34:31An error has occured in the file C:\xampp\htdocs\2330041\account.php at line 101: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 11:34:31An error has occured in the file C:\xampp\htdocs\2330041\account.php at line 106: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 11:43:00An error has occured in the file C:\xampp\htdocs\2330041\buy.php at line 83: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 11:43:49An error has occured in the file C:\xampp\htdocs\2330041\Objects\product.php at line 166: 2 - Undefined array key "Purchase_Price"
+2025-05-05 11:47:18An error has occured in the file C:\xampp\htdocs\2330041\Objects\product.php at line 166: 2 - Undefined array key "Purchase_Price"
+2025-05-05 11:48:17An error has occured in the file C:\xampp\htdocs\2330041\Objects\product.php at line 166: 2 - Undefined array key "Purchase_Price"
+2025-05-05 11:50:45An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 310: 2 - Undefined array key "pro"
+2025-05-05 11:50:51An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 310: 2 - Undefined array key "pro"
+2025-05-05 11:50:51An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 310: 2 - Undefined array key "pro"
+2025-05-05 11:50:55An error has occured in the file C:\xampp\htdocs\2330041\Objects\product.php at line 166: 2 - Undefined array key "Purchase_Price"
+2025-05-05 11:52:15An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 310: 2 - Undefined array key "pro"
+2025-05-05 11:52:17An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 310: 2 - Undefined array key "pro"
+2025-05-05 11:52:17An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 310: 2 - Undefined array key "pro"
+2025-05-05 11:52:17An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 310: 2 - Undefined array key "pro"
+2025-05-05 11:52:26An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 310: 2 - Undefined array key "pro"
+2025-05-05 11:52:27An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 310: 2 - Undefined array key "pro"
+2025-05-05 11:52:59An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 310: 2 - Undefined array key "pro"
+2025-05-05 11:53:01An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 310: 2 - Undefined array key "pro"
+2025-05-05 11:53:03An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 310: 2 - Undefined array key "pro"
+2025-05-05 11:53:04An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 310: 2 - Undefined array key "pro"
+2025-05-05 11:53:06An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 310: 2 - Undefined array key "pro"
+2025-05-05 11:53:38An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 310: 2 - Undefined array key "pro"
+2025-05-05 11:53:40An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 310: 2 - Undefined array key "pro"
+2025-05-05 11:53:55An error has occured in the file C:\xampp\htdocs\2330041\Objects\product.php at line 166: 2 - Undefined array key "Purchase_Price"
+2025-05-05 11:58:39An exception has occured in the file C:\xampp\htdocs\2330041\Objects\customer.phpat line 210: 0 - Call to undefined method customer::isUsernameTaken()
+2025-05-05 11:58:42An exception has occured in the file C:\xampp\htdocs\2330041\Objects\customer.phpat line 210: 0 - Call to undefined method customer::isUsernameTaken()
+2025-05-05 12:00:07An exception has occured in the file C:\xampp\htdocs\2330041\Objects\customer.phpat line 210: 0 - Call to undefined method customer::isUsernameTakenByOther()
+2025-05-05 12:08:50An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 33: 2 - Undefined array key "Firstname"
+2025-05-05 12:08:50An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 33: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 12:08:50An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 34: 2 - Undefined array key "Lastname"
+2025-05-05 12:08:50An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 34: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 12:08:50An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 35: 2 - Undefined array key "Address"
+2025-05-05 12:08:50An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 35: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 12:08:50An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 36: 2 - Undefined array key "city"
+2025-05-05 12:08:50An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 36: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 12:08:50An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 37: 2 - Undefined array key "province"
+2025-05-05 12:08:50An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 37: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 12:08:50An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 38: 2 - Undefined array key "postal"
+2025-05-05 12:08:50An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 38: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 12:08:50An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 39: 2 - Undefined array key "username"
+2025-05-05 12:08:50An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 39: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 12:09:14An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 137: 2 - Undefined variable $erroravatar
+2025-05-05 12:09:14An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 323: 8 - Only variables should be passed by reference
+2025-05-05 12:09:25An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 2 - Undefined variable $existingHash
+2025-05-05 12:09:25An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 8192 - password_verify(): Passing null to parameter #2 ($hash) of type string is deprecated
+2025-05-05 12:09:57An error has occured in the file C:\xampp\htdocs\2330041\Objects\product.php at line 166: 2 - Undefined array key "Purchase_Price"
+2025-05-05 12:15:49An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 2 - Undefined variable $existingHash
+2025-05-05 12:15:49An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 8192 - password_verify(): Passing null to parameter #2 ($hash) of type string is deprecated
+2025-05-05 12:52:13An error has occured in the file C:\xampp\htdocs\2330041\Objects\product.php at line 166: 2 - Undefined array key "Purchase_Price"
+2025-05-05 12:52:22An error has occured in the file C:\xampp\htdocs\2330041\Objects\product.php at line 166: 2 - Undefined array key "Purchase_Price"
+2025-05-05 13:23:41An error has occured in the file C:\xampp\htdocs\2330041\buy.php at line 114: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:23:41An error has occured in the file C:\xampp\htdocs\2330041\buy.php at line 119: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:23:42An error has occured in the file C:\xampp\htdocs\2330041\order.php at line 88: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:23:42An error has occured in the file C:\xampp\htdocs\2330041\order.php at line 93: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:23:43An error has occured in the file C:\xampp\htdocs\2330041\account.php at line 130: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:23:43An error has occured in the file C:\xampp\htdocs\2330041\account.php at line 135: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:23:44An error has occured in the file C:\xampp\htdocs\2330041\buy.php at line 114: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:23:44An error has occured in the file C:\xampp\htdocs\2330041\buy.php at line 119: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:24:57An error has occured in the file C:\xampp\htdocs\2330041\order.php at line 88: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:24:57An error has occured in the file C:\xampp\htdocs\2330041\order.php at line 93: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:25:26An error has occured in the file C:\xampp\htdocs\2330041\account.php at line 130: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:25:26An error has occured in the file C:\xampp\htdocs\2330041\account.php at line 135: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:26:42An error has occured in the file C:\xampp\htdocs\2330041\Objects\product.php at line 166: 2 - Undefined array key "Purchase_Price"
+2025-05-05 13:26:49An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 2 - Undefined variable $existingHash
+2025-05-05 13:26:49An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 8192 - password_verify(): Passing null to parameter #2 ($hash) of type string is deprecated
+2025-05-05 13:26:50An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 2 - Undefined variable $existingHash
+2025-05-05 13:26:50An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 8192 - password_verify(): Passing null to parameter #2 ($hash) of type string is deprecated
+2025-05-05 13:26:55An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 2 - Undefined variable $existingHash
+2025-05-05 13:26:55An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 8192 - password_verify(): Passing null to parameter #2 ($hash) of type string is deprecated
+2025-05-05 13:27:46An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 2 - Undefined variable $existingHash
+2025-05-05 13:27:46An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 8192 - password_verify(): Passing null to parameter #2 ($hash) of type string is deprecated
+2025-05-05 13:27:46An exception has occured in the file C:\xampp\htdocs\2330041\Objects\customer.phpat line 341: 1153 - Got a packet bigger than 'max_allowed_packet' bytes
+2025-05-05 13:27:46An error has occured in the file Unknown at line 0: 2 - Unknown: Error occurred while closing statement
+2025-05-05 13:28:26An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 2 - Undefined variable $existingHash
+2025-05-05 13:28:26An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 8192 - password_verify(): Passing null to parameter #2 ($hash) of type string is deprecated
+2025-05-05 13:28:39An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 33: 2 - Undefined array key "Firstname"
+2025-05-05 13:28:39An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 33: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:28:39An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 34: 2 - Undefined array key "Lastname"
+2025-05-05 13:28:39An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 34: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:28:39An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 35: 2 - Undefined array key "Address"
+2025-05-05 13:28:39An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 35: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:28:39An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 36: 2 - Undefined array key "city"
+2025-05-05 13:28:39An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 36: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:28:39An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 37: 2 - Undefined array key "province"
+2025-05-05 13:28:39An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 37: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:28:39An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 38: 2 - Undefined array key "postal"
+2025-05-05 13:28:39An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 38: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:28:39An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 39: 2 - Undefined array key "username"
+2025-05-05 13:28:39An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 39: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:28:56An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 137: 2 - Undefined variable $erroravatar
+2025-05-05 13:28:56An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 323: 8 - Only variables should be passed by reference
+2025-05-05 13:29:11An error has occured in the file C:\xampp\htdocs\2330041\PHPFunctions\2330041Functions.php at line 310: 2 - Undefined array key "pro"
+2025-05-05 13:48:24An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 2 - Undefined variable $existingHash
+2025-05-05 13:48:24An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 8192 - password_verify(): Passing null to parameter #2 ($hash) of type string is deprecated
+2025-05-05 13:48:37An error has occured in the file C:\xampp\htdocs\2330041\Objects\product.php at line 166: 2 - Undefined array key "Purchase_Price"
+2025-05-05 13:49:02An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 33: 2 - Undefined array key "Firstname"
+2025-05-05 13:49:02An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 33: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:49:02An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 34: 2 - Undefined array key "Lastname"
+2025-05-05 13:49:02An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 34: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:49:02An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 35: 2 - Undefined array key "Address"
+2025-05-05 13:49:02An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 35: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:49:02An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 36: 2 - Undefined array key "city"
+2025-05-05 13:49:02An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 36: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:49:02An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 37: 2 - Undefined array key "province"
+2025-05-05 13:49:02An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 37: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:49:02An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 38: 2 - Undefined array key "postal"
+2025-05-05 13:49:02An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 38: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 13:49:02An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 39: 2 - Undefined array key "username"
+2025-05-05 13:49:02An error has occured in the file C:\xampp\htdocs\2330041\register.php at line 39: 8192 - htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated
+2025-05-05 20:46:53An error has occured in the file C:\xampp\htdocs\2330041\Objects\product.php at line 166: 2 - Undefined array key "Purchase_Price"
+2025-05-05 20:46:59An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 2 - Undefined variable $existingHash
+2025-05-05 20:46:59An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 8192 - password_verify(): Passing null to parameter #2 ($hash) of type string is deprecated
+2025-05-05 20:47:27An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 2 - Undefined variable $existingHash
+2025-05-05 20:47:27An error has occured in the file C:\xampp\htdocs\2330041\Objects\customer.php at line 330: 8192 - password_verify(): Passing null to parameter #2 ($hash) of type string is deprecated

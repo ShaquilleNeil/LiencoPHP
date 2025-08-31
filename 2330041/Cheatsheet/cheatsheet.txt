@@ -1,0 +1,303 @@
+Shaquille Neil cheat sheet
+
+
+
+This is how you store and manage errors on the page
+
+function manageError($errorNumber, $errorMessage, $errorFile,$errorLine)
+{
+    $timestamp = date("Y-m-d H:i:s");
+    $genericError = $timestamp ."An error has occured";
+    $detailedError = $timestamp ."An error has occured in the file ". $errorFile . " at line "
+            . $errorLine . ": ".$errorNumber. " - ".$errorMessage . "\r\n";
+    
+    if(DEBUGGING){
+        echo $detailedError;
+    }
+    else
+    {
+        echo $genericError;
+    }
+    
+    file_put_contents("ErrorLogs/errors.log",$detailedError, FILE_APPEND);
+    
+}
+
+
+
+This is how you manage and store exceptions on the page
+
+
+function manageException($error)
+{
+    $timestamp = date("Y-m-d H:i:s");
+    $genericError =$timestamp .'An error has occured';
+    $detailedError = $timestamp ."An exception has occured in the file "
+            .$error->getFile(). "at line " .$error->getLine() . ": " . $error->getCode().
+            " - ". $error->getMessage(). "\r\n";
+    
+    if(DEBUGGING)
+    {
+        echo $detailedError;
+    }
+    else
+    {
+        echo $genericError;
+    }
+    
+    file_put_contents("ErrorLogs/errors.log",$detailedError,FILE_APPEND);
+}
+
+
+How to set the errors
+
+set_error_handler("manageError");
+set_exception_handler("manageException");
+
+
+Assigning time down to seconds 
+$timestamp = date("Y-m-d H:i:s");
+
+
+Setting a constant variable
+const IMAGES_FOLDER = "Images/";
+
+Setting a regular variable
+ $larger = 'p1.png';
+
+
+Calling php within html elements
+ <h3><?php echo $details;  ?></h3>
+
+
+Decoding a json file into an array
+ $fileLineArray = json_decode($fileJSONLine);
+
+
+
+checking if the action specified in the address window is set5
+ if(isset($_GET["action"])){}
+
+
+Opening a file
+$fileHandle = fopen("Stored_info/Purchases.txt", "r") or exit("Unable to open the file");
+
+closing a file
+fclose($fileHandle);
+
+
+Protecting variable from injection
+$productcode = htmlspecialchars($_POST["productcode"]);
+
+
+Creating a table with headers and rows with php
+
+ echo '<table class="table">';
+    
+       echo '<tr>';
+           
+           echo '<th class="header"> Product Code </th>' ;
+           echo '<th class="header"> First Name </th>' ;
+           echo '<th class="header"> Last Name</th>' ;
+           echo '<th class="header"> City </th>' ;
+           echo '<th class="header"> Price </th>' ;
+           echo '<th class="header"> Quantity </th>' ;
+           echo '<th class="header"> Comments </th>' ;
+           echo '<th class="header"> Subtotal </th>' ;
+           echo '<th class="header"> Tax Amount </th>' ;
+           echo '<th class="header"> Grand Total </th>' ;
+           echo '</tr>';
+    
+
+Adding data from an array to table
+
+ echo '<tr class="row">';
+                echo '<td class="data">' . $fileLineArray[0] . '</td>';
+                echo '<td class="data">' . $fileLineArray[1] . '</td>';
+                echo '<td class="data">' . $fileLineArray[2] . '</td>';
+                echo '<td class="data">' . $fileLineArray[3] . '</td>';
+                echo '<td class="data">' . $fileLineArray[4] . '</td>';
+                echo '<td class="data">' . $fileLineArray[5] . '$</td>';
+                echo '<td class="data">' . $fileLineArray[6] . '</td>';
+                echo '<td class="data subtotal ' .$colornum . '" >' . $fileLineArray[7] . '$</td>'; //Adding color to the subtotal column
+                echo '<td class="data">' . $fileLineArray[8] . '$</td>';
+                echo '<td class="data">' . $fileLineArray[9] . '$</td>';
+                    
+               echo '</tr>';     
+                
+
+How to sanitize variables
+$firstname = htmlspecialchars($_POST['Firstname']);
+
+
+holding value in input 
+<input type="text" name="Firstname" value="<?php echo htmlspecialchars($firstname); ?>" /> 
+
+calling error variable 
+<span class="redtext"><?php echo $errorpassword; ?></span
+
+setting constants
+const TAX_RATE = 0.137;
+const USERNAME_LENGTH = 15;
+const POSTAL_LEN = 7;
+const FIRST_LEN = 20;
+const LAST_LEN = 20;
+const AD_LEN = 25;
+const CITY_LEN = 25;
+const COMMENT_LEN = 200;
+
+
+starting a session 
+session_start();
+
+declaring global variables 
+global $errorusername, $errorfirstname, $errorlastname, $errorcity, $erroraddress, $errorprovince, $errorpostal, $errorpassword, $errorproduct, $errorquantity, $errorcomment, $errorlogin;
+
+
+Error handling functions 
+function manageError($errorNumber, $errorMessage, $errorFile, $errorLine) {
+    $timestamp = date("Y-m-d H:i:s");
+    $genericError = $timestamp ."An error has occured";
+    $detailedError = $timestamp ."An error has occured in the file ". $errorFile . " at line " . $errorLine . ": ".$errorNumber. " - ".$errorMessage . "\r\n";
+    if(DEBUGGING){
+        echo $detailedError;
+    } else {
+        echo $genericError;
+    }
+    file_put_contents("ErrorLogs/errors.log", $detailedError, FILE_APPEND);
+}
+
+set_error_handler("manageError");
+
+
+except6ion handling function
+
+function manageException($error) {
+    $timestamp = date("Y-m-d H:i:s");
+    $genericError = $timestamp .'An error has occured';
+    $detailedError = $timestamp ."An exception has occured in the file ". $error->getFile() . "at line " .$error->getLine() . ": " . $error->getCode()." - ". $error->getMessage(). "\r\n";
+    if(DEBUGGING) {
+        echo $detailedError;
+    } else {
+        echo $genericError;
+    }
+    file_put_contents("ErrorLogs/errors.log", $detailedError, FILE_APPEND);
+}
+
+set_exception_handler("manageException");
+
+
+Creating and handling cookies 
+
+function createCookie() {
+    $_SESSION["user"] = htmlspecialchars($_POST["username"]);
+    $redirect = isset($_POST['redirect']) ? $_POST['redirect'] : 'index.php';
+    header('Location:' . $redirect);
+    exit();
+}
+
+function deleteCookie() {
+    session_destroy();
+    header('Location: index.php');
+    exit();
+}
+
+function readCookie() {
+    global $user;
+    if (isset($_SESSION["user"])) {
+        $user = htmlspecialchars($_SESSION["user"]);
+        $_SESSION["user"] = $user;
+    }
+}
+
+calling php inside html
+
+<h3><?php echo $details; ?></h3>
+
+checking if action is set in ther url
+
+if(isset($_GET["action"])){
+    // Perform action
+}
+
+Opening a file:
+
+$fileHandle = fopen("Stored_info/Purchases.txt", "r") or exit("Unable to open the file");
+
+Closing a file:
+
+fclose($fileHandle);
+
+
+Reading a JSON file into an array
+
+$fileLineArray = json_decode($fileJSONLine);
+
+
+including required files
+
+require_once 'Objects/customer.php';
+require_once 'Objects/customers.php';
+require_once 'Objects/products.php';
+require_once 'Objects/product.php';
+require_once 'Objects/order.php';
+require_once 'Objects/orders.php';
+
+
+loading a custoimer and saving 
+$customer = new customer();
+$customer->load($_SESSION['cid']);
+$customer->setFirstName($firstname);
+$customer->setLastName($lastname);
+$customer->setAddress($address);
+$customer->setCity($city);
+$customer->setProvince($province);
+$customer->setPostal($postal);
+$customer->setUserName($username);
+$customer->setPassword($password);
+$customer->setAvatar($avatar);
+$customer->save();
+
+
+handling login
+
+if(isset($_POST["login"])){
+    $username = htmlspecialchars($_POST["username"]);
+    $password = htmlspecialchars($_POST["password"]);
+    if($username == ""){ $errorusername = "Username Cannot be empty"; }
+    if($password == ""){ $errorpassword = "Password Cannot be empty"; }
+    if($errorusername == "" && $errorpassword == ""){
+        $c = new customer();
+        if ($c->check($username, $password)) {
+            createCookie();
+            $_SESSION['cid'] = $c->getCid();
+            header("Location: " . $redirect);
+        } else {
+            $errorlogin = "Incorrect Username or Password";
+        }
+    }
+}
+
+
+handling user registration 
+
+if (isset($_POST["register"])) {
+    $firstname = htmlspecialchars($_POST['Firstname']);
+    $lastname = htmlspecialchars($_POST['Lastname']);
+    $address = htmlspecialchars($_POST['Address']);
+    $city = htmlspecialchars($_POST['city']);
+    $province = htmlspecialchars($_POST['province']);
+    $postal = htmlspecialchars($_POST['postal']);
+    $username = htmlspecialchars($_POST['username']);
+    $password = htmlspecialchars($_POST['pass']);
+    
+    // Perform validation and save customer
+}
+
+
+redirecting to https
+
+if (!isset($_SERVER["HTTPS"]) || $_SERVER["HTTPS"] != "on") {
+    header('Location: https://' . $_SERVER["HTTP_HOST"] . $_SERVER["REQUEST_URI"]);
+    exit();
+}

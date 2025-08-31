@@ -1,0 +1,535 @@
+/* Navbar container styling */
+.navbar-container {
+    display: flex; /* Flexbox layout */
+    align-items: center; /* Vertically align items */
+    justify-content: space-between; /* Space between navbar items */
+    padding: 1px;
+    position: fixed; /* Fixed at the top of the page */
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;  
+    background-color: black;
+    height: 35px;
+}
+
+/* Color classes for different texts */
+.red {
+    color: red;
+}
+
+.orange {
+    color: orange;
+}
+
+.green {
+    color: green;
+}
+
+/* Styling for the image inside the navbar */
+.navbar-container img {
+    margin-top: 40px;
+    width: 100px;
+    height: auto;
+}
+
+/* Confirm modal styling */
+.confirm {
+    padding: 10px;
+    position: fixed;
+    top: 40%;
+    left: 65%;
+    transform: translate(-50%, -50%); /* Center the modal */
+    background-color: rgba(0,0,0,0.7);
+}
+
+/* Styling for the download button */
+.download {
+    background-color: blue; 
+    height: 50px;
+    border-radius: 10px;
+}
+
+.download:hover {
+    background-color: red;
+    color: black;
+}
+
+.download a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Navbar styling */
+.navbar {
+    display: flex;
+    gap: 30px; /* Space between navbar items */
+    justify-content: flex-end;  
+    background-color: black;
+    height: 35px;
+}
+
+/* Navbar link styling */
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px; 
+    font-weight: bold;
+    padding: 5px;
+    border-radius: 5px;
+    transition: background-color 0.3s; /* Smooth transition for background */
+}
+
+/* Navbar link hover effect */
+.navbar a:hover {
+    background-color: #0056b3; /* Blue background on hover */
+    color: white;
+}
+
+/* Body styling */
+.body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;  
+    background-image: url('../Images/image1.jpg'); /* Background image */
+    background-color: black;
+    background-size: cover; /* Make background cover the entire screen */
+    overflow: hidden;
+}
+
+/* Print body styling with a different background image */
+.print-body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;  
+    background-image: url('../Images/Image1b.jpg'); /* Different background for print */
+    background-size: cover;
+    overflow: hidden; 
+}
+
+/* Make print body images semi-transparent */
+.print-body img {
+    opacity: 0.3;
+}
+
+/* Ad container styling */
+.adcontainer {
+    width: 100%;
+    max-width: 1000px;
+    background-color: rgba(0,0,0,0.3);
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+}
+
+/* Styling for the ad details section */
+.details {
+    width: 50%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.3);
+    font-size: 30px;
+    color: white;
+}
+
+.details h3 {
+    font-size: 30px;
+    color: white;
+}
+
+/* Image container styling */
+.imgcont {
+    width: 50%;
+    height: 100%;
+}
+
+/* Make the image inside the container cover the space */
+.imgcont img {
+    width: 100%;
+    height: 100%;
+}
+
+/* Large image style */
+.large {
+    border: 6px solid green;
+    transform: scale(1.5);
+    object-fit: cover;
+    width: 200%;
+    margin-top: 110px;
+    margin-left: 130px;
+}
+
+/* Footer styling */
+.footer {
+    width: 100%;
+    background-color: black;
+    bottom: 0;
+    color: white;
+    text-align: center;
+    position: fixed;
+    height: 35px;
+}
+
+/* Search result section styling */
+#searchResults {
+    padding: 10px;
+    margin-bottom: 700px;
+}
+
+/* Error text styling */
+.redtext {
+    margin-top: 2px;
+    color: red;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+/* Styling for error results page */
+.errorresult {
+    font-size: 100px;
+    top: 0;
+    padding: 20px;
+    margin-bottom: 100px;
+}
+
+/* Table styling */
+.table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    text-align: left;
+    border: 2px solid black;
+    background-color: whitesmoke;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* Header styling in table */
+.header {
+    background-color: #0056b3;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid black;
+    width: 400px;
+}
+
+/* Data cell styling in table */
+.data {
+    padding:0;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+    border: 1px solid black;
+}
+
+/* Hover effect for table rows */
+.row:hover {
+    background-color: skyblue;
+}
+
+/* Form container styling */
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    padding: 10px;
+    margin: 0 auto; /* Center the form block */
+    text-align: center;
+}
+
+/* Form styling */
+.form {
+    width: 300px;
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+    margin-bottom: 270px;
+    align-items: center;
+}
+
+/* Heading style */
+h1 {
+    font-size: 80px;
+    color: white;
+}
+
+h3 {
+    font-size: 20px;
+    color: white;
+}
+
+form h3 {
+    text-align: center;
+}
+
+/* Horizontal line style */
+.line {
+    margin-top: -50px;
+    border-bottom: 2px solid white;
+    width: 50%;
+}
+
+/* Input field styling */
+form input[type="text"],
+form input[type="password"] {
+    text-align: center;
+    background: #ecf0f3;
+    padding: 8px;
+    padding-left: 20px;
+    height: 10px;
+    width: 90%;
+    font-size: 14px;
+    border-radius: 10px;
+    box-shadow: inset 6px 6px 6px #cbced1, inset -6px -6px 6px white;
+    margin-bottom: -10px;
+}
+
+/* Button container styling */
+.buttons {
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+/* Reset and number input field styling */
+form input[type="reset"],
+form input[type="number"] {
+    height: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 10px;
+    margin-bottom: -2px;
+    width: 90%;
+    text-align: center;
+}
+
+/* Select dropdown styling */
+form select {
+    height: 40px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+/* Submit button styling */
+form input[type="submit"] {
+    text-align: center;
+    background: #fff;
+    font-size: 14px;
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 26px;
+    text-transform: uppercase;
+    font-weight: 700;
+    align-items: center;
+    width: 80%;
+    color: #4C489D;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+/* Hover effects for reset and submit buttons */
+form input[type="reset"]:hover,
+form input[type="submit"]:hover {
+    border: 3px solid aqua;
+    cursor: pointer;
+    transform: scale(1.00);
+}
+
+/* Paragraph text inside form */
+form p {
+    color: white;
+}
+
+form {
+    color: white;
+}
+
+/* Logout button styling */
+.logout {
+    margin-right: 1200px;
+    position: absolute;
+    top: 0;
+}
+
+/* Logout container styling */
+.logout_container {
+    width: 500px;
+    display: flex;
+    flex-direction: row;
+}
+
+/* Home button styling */
+.loghome {
+    position: absolute;
+    margin-top: 1100px;
+    align-content: center;
+    text-align: center;
+}
+
+/* Link styling */
+a {
+    text-decoration: none;
+    font-weight: 500;
+    color: aqua;
+}
+
+/* Message text styling */
+.messgae {
+    font-size: 20px;
+    margin-top: 20px;
+    font-style: italic;
+}
+
+/* Profile image styling */
+.profile img {
+    margin-top: 20px;
+    border-radius: 10px;
+    border: 2px solid white;
+}
+
+/* Submit button with specific class 'button' styling */
+input[type="submit"].button {
+    border-radius: 10px;
+    width: 200px;
+    height: 50px;
+    font-size: 20px;
+    border: 5px solid black;
+}
+
+input[type="submit"].button:hover {
+    border: 3px solid aqua;
+    transform: scale(1);
+}
+
+/* Home image styling */
+.homeimg {
+    width: 300px;
+    margin-bottom: -20px;
+}
+
+/* Orders section styling */
+.orders {
+    position: absolute;
+    top: 200px;
+}
+
+/* Avatar image styling */
+.avatar {
+    border: 1px solid white;
+    width: 90px;
+    height: 90px;
+}
+
+/* Account info container styling */
+.accountinfo {
+    margin-top: 50px;
+}
+
+/* Download section styling */
+.download {
+    position: absolute; 
+    bottom: 50px;         
+    right: 0; 
+}
+
+/* Select dropdown styling */
+.select {
+    text-align: center;
+    width: 90%;
+}
+
+/* Button styling for regular button element */
+button {
+    text-align: center;
+    background: #fff;
+    font-size: 14px;
+    margin-top: 30px;
+    padding: 16px 20px;
+    border-radius: 26px;
+    text-transform: uppercase;
+    font-weight: 700;
+    align-items: center;
+    width: 50%;
+    color: #4C489D;
+    cursor: pointer;
+}
+
+/* Hover effect for buttons */
+button:hover {
+    border: 3px solid aqua;
+    cursor: pointer;
+    transform: scale(1.00);
+    text-align: center;
+}
+
+/* Styling for the register button */
+.register .reg-button {
+    width: 50%;
+    background-color: aqua;
+    margin-left: 200px;
+}
+
+/* Additional styling for the download section */
+.download {
+    width: 400px;
+}
+
+/* Register form container styling */
+.register {
+    margin-top: 20px;
+    width: 800px;
+    justify-content: center;
+}
+
+/* Form inner styling for side-by-side form layout */
+.form-inner {
+    display: flex;
+    border: 1px solid #ccc;
+    width: 800px;
+    margin: 0 auto;
+}
+
+/* Form side-by-side section styling */
+.formside {
+    flex: 1;
+    padding: 20px;
+}
+
+/* Left form section with a border to the right */
+.formside .left {
+    border-right: 1px solid #999;
+}
+
+/* Delete button styling */
+.deletebutton {
+    width: 100px;
+    margin-bottom: 20px;
+}
+
+/* Time input field styling */
+.time {
+    width: 250px;
+}
